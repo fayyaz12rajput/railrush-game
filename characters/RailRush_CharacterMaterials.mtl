@@ -1,0 +1,159 @@
+newmtl Skin_Warm
+Kd 0.7200 0.4300 0.2800
+Ka 0.08 0.08 0.08
+Ks 0.08 0.08 0.08
+Ns 24.0
+d 1.0
+illum 2
+
+newmtl Skin_Medium
+Kd 0.4800 0.2700 0.1700
+Ka 0.08 0.08 0.08
+Ks 0.08 0.08 0.08
+Ns 24.0
+d 1.0
+illum 2
+
+newmtl Skin_Deep
+Kd 0.2700 0.1400 0.0900
+Ka 0.08 0.08 0.08
+Ks 0.08 0.08 0.08
+Ns 24.0
+d 1.0
+illum 2
+
+newmtl Hair_Dark
+Kd 0.0350 0.0250 0.0200
+Ka 0.08 0.08 0.08
+Ks 0.08 0.08 0.08
+Ns 24.0
+d 1.0
+illum 2
+
+newmtl Hair_Brown
+Kd 0.1600 0.0750 0.0350
+Ka 0.08 0.08 0.08
+Ks 0.08 0.08 0.08
+Ns 24.0
+d 1.0
+illum 2
+
+newmtl Hair_Blond
+Kd 0.7200 0.4800 0.1600
+Ka 0.08 0.08 0.08
+Ks 0.08 0.08 0.08
+Ns 24.0
+d 1.0
+illum 2
+
+newmtl White
+Kd 0.8800 0.8800 0.8200
+Ka 0.08 0.08 0.08
+Ks 0.08 0.08 0.08
+Ns 24.0
+d 1.0
+illum 2
+
+newmtl Black
+Kd 0.0250 0.0300 0.0400
+Ka 0.08 0.08 0.08
+Ks 0.08 0.08 0.08
+Ns 24.0
+d 1.0
+illum 2
+
+newmtl Sole
+Kd 0.0800 0.0750 0.0700
+Ka 0.08 0.08 0.08
+Ks 0.08 0.08 0.08
+Ns 24.0
+d 1.0
+illum 2
+
+newmtl Eye
+Kd 0.0150 0.0120 0.0100
+Ka 0.08 0.08 0.08
+Ks 0.08 0.08 0.08
+Ns 24.0
+d 1.0
+illum 2
+
+newmtl Blue
+Kd 0.0350 0.2200 0.6800
+Ka 0.08 0.08 0.08
+Ks 0.08 0.08 0.08
+Ns 24.0
+d 1.0
+illum 2
+
+newmtl Red
+Kd 0.7200 0.0450 0.0350
+Ka 0.08 0.08 0.08
+Ks 0.08 0.08 0.08
+Ns 24.0
+d 1.0
+illum 2
+
+newmtl Yellow
+Kd 0.9500 0.5800 0.0250
+Ka 0.08 0.08 0.08
+Ks 0.08 0.08 0.08
+Ns 24.0
+d 1.0
+illum 2
+
+newmtl Green
+Kd 0.0350 0.3800 0.1800
+Ka 0.08 0.08 0.08
+Ks 0.08 0.08 0.08
+Ns 24.0
+d 1.0
+illum 2
+
+newmtl Purple
+Kd 0.3000 0.0800 0.5200
+Ka 0.08 0.08 0.08
+Ks 0.08 0.08 0.08
+Ns 24.0
+d 1.0
+illum 2
+
+newmtl Teal
+Kd 0.0150 0.4200 0.4300
+Ka 0.08 0.08 0.08
+Ks 0.08 0.08 0.08
+Ns 24.0
+d 1.0
+illum 2
+
+newmtl Orange
+Kd 0.9500 0.2500 0.0250
+Ka 0.08 0.08 0.08
+Ks 0.08 0.08 0.08
+Ns 24.0
+d 1.0
+illum 2
+
+newmtl Grey
+Kd 0.2000 0.2200 0.2500
+Ka 0.08 0.08 0.08
+Ks 0.08 0.08 0.08
+Ns 24.0
+d 1.0
+illum 2
+
+newmtl Denim
+Kd 0.0450 0.0900 0.2200
+Ka 0.08 0.08 0.08
+Ks 0.08 0.08 0.08
+Ns 24.0
+d 1.0
+illum 2
+
+newmtl Gold
+Kd 0.9500 0.6200 0.0800
+Ka 0.08 0.08 0.08
+Ks 0.08 0.08 0.08
+Ns 24.0
+d 1.0
+illum 2

@@ -1,0 +1,7 @@
+signing/
+build/
+build-v11/
+build-v2/
+*.apk
+*.aab
+*.idsig
